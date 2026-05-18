@@ -1,0 +1,19 @@
+<!--index.wxml-->
+<view class="container">
+<image class="img" src="/image/bj1.jpg" mode="widthFix" ></image>
+<view class="tittle">
+<text> 人间有真味，半酣意尤长…… </text> <!--&nbsp; &lt;
+<text> 打卡五个地点，可以获得标志权……</text>&nbsp;
+<text> 事已至此，先吃饭吧……</text>&nbsp;
+<text> 吧唧一口，吃掉难过……</text>&nbsp;-->
+</view>
+<text>\n</text>
+<button bindtap="test1">早餐</button>
+<button bindtap="test2">正餐</button>
+<button bindtap="test3">小吃</button>
+<button bindtap="test4">宵夜</button>
+<button bindtap="test5">咖啡</button>
+</view>
+<!-- 按钮 -->
+<tabBar></tabBar>
+

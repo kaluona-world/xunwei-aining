@@ -1,0 +1,26 @@
+/* pages/information/01.wxss */
+/* 轮播图设置 */
+swiper {
+  width: 100%;
+  height: calc(100vw * 327 /  491);
+}
+image {
+  width: 100%;
+}
+
+
+/* 标题字体、附加内容字体 */
+/* 标题 */
+.font_title{       
+  /* font-family: cursive; */
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 3.5ch;
+}
+/* 正文 */
+.font_text{
+  color: gray;
+  font-size: 22px;
+  line-height: 2.7ch;
+
+}

@@ -1,0 +1,6 @@
+<!--pages/adress/mymap.wxml-->
+<!--<text>pages/adress/mymap.wxml</text>-->
+  <map id="map"  longitude="102.46960" latitude="24.91645" name=""
+ show-compass="true" show-scale="true" style="width:100vh;height:100vh" scale="18" markers="{{markers}}" include-points="{{markers}} " bondmarkertap="markertap">
+  </map>
+

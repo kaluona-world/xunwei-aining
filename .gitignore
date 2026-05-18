@@ -1,0 +1,34 @@
+# WorkBuddy
+.workbuddy/
+
+# 微信小程序
+node_modules/
+miniprogram_npm/
+*.log
+.project.*
+
+# 微信开发者工具
+project.private.config.json
+
+# macOS
+.DS_Store
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+
+# 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+
+# 系统文件
+Desktop.ini
+Thumbs.db
+$RECYCLE.BIN/

@@ -1,0 +1,15 @@
+/* pages/breakfast/breakfast.wxss */
+.view {
+  position: absolute;
+  width: 100%;
+  height:1000rpx;
+  bottom: 20%;
+}
+.map {
+  width: 100%;
+   /* 改成 height: 100%就不行，神奇的罪恶之源*/
+  height: 1000rpx;
+ }
+.container {
+  margin-bottom: 100rpx; 
+}

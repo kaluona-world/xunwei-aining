@@ -1,0 +1,8 @@
+{
+  "usingComponents": {
+    "tabBar": "../../custom-tab-bar/tabbar"
+  },
+  "navigationBarTitleText":"零碎",
+  "backgroundTextStyle": "light",
+  "navigationBarTextStyle": "black"
+}

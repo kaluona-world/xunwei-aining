@@ -1,0 +1,46 @@
+/**index.wxss**/
+page {
+  margin:0;
+  padding:0;
+}
+
+.container {
+  margin-bottom: 100rpx; 
+}
+
+.img{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:50vh;
+  z-index:-1;
+}
+
+.content {
+  padding-top:52vh;
+}
+
+.userinfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #aaa;
+}
+
+.userinfo-avatar {
+  overflow: hidden;
+  width: 128rpx;
+  height: 128rpx;
+  margin: 20rpx;
+  border-radius: 50%;
+}
+
+.usermotto {
+  margin-top: 200px;
+}
+
+.tittle{
+color: rgb(134, 128, 128);
+
+}

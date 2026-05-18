@@ -1,0 +1,16 @@
+<!--index.wxml-->
+<view class="container">
+<image class="img" src="../../images/home_bg.jpg" mode="aspectFill" ></image>
+<view class="content">
+<view class="tittle">
+<text> 人间有真味，半酣意尤长…… </text>
+</view>
+<text>\n</text>
+<button bindtap="test1">食物</button>
+<button bindtap="test5">咖啡</button>
+<button bindtap="test2">书店</button>
+<button bindtap="test4">其他</button>
+</view>
+</view>
+<!-- 按钮 -->
+<tabBar></tabBar>

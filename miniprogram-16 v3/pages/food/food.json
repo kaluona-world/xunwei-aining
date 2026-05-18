@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "tabBar": "../../custom-tab-bar/tabbar"
+  },
+  "navigationBarTitleText": "美食"
+}

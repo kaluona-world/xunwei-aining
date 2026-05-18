@@ -1,0 +1,37 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/adress/mymap",
+    "pages/food/food",
+    "pages/bookstore/bookstore",
+    "pages/bits/bits",
+    "pages/coffee/coffee"
+  ],
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#000",
+    "navigationBarTitleText": " 寻味 ",
+    "navigationBarTextStyle": "white"
+  },
+  "style": "v2",
+
+  "sitemapLocation": "sitemap.json",
+  "plugins": {
+    "routePlan": {
+      "version": "1.0.19",
+      "provider": "wx50b5593e81dd937a"
+    }
+  },
+  "requiredPrivateInfos": ["getLocation"],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "寻味安宁请求获取您的位置权限"
+    }
+  },
+  "usingComponents": {
+    "tencent-map": "plugin://myPlugin/tencentMap"
+  },
+
+  "lazyCodeLoading": "requiredComponents"
+}

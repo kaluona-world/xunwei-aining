@@ -1,0 +1,36 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/logs/logs",
+    "pages/adress/mymap",
+    "pages/search/search",
+    "pages/information/01",
+    "pages/breakfast/breakfast",
+    "pages/lunch/lunch",
+    "pages/dinner/dinner",
+    "pages/after-tea/after-tea",
+    "pages/night snack/night snack"
+  ],
+  "tabBar": {
+    "backgroundColor": "#fff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "LED Group"
+      },
+      {
+        "pagePath": "pages/adress/mymap",
+        "text": "Map"
+      }
+    ]
+  },
+  "window": {
+    "backgroundTextStyle": "dark",
+    "navigationBarBackgroundColor": "#000",
+    "navigationBarTitleText": "寻味安宁",
+    "navigationBarTextStyle": "white"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,14 @@
+<!--pages/adress/mymap.wxml-->
+<!--<text>pages/adress/mymap.wxml</text>-->
+<map id="map"  longitude="102.46960" latitude="24.91645" name=""
+ show-compass="true" show-scale="true" style="width: 100vh; height: 100vh; position: relative; left: 0rpx; top: -156rpx" scale="18" markers="{{markers}}" include-points="{{markers}} " bondmarkertap="markertap">
+  </map>
+
+<button style="width: 321rpx; height: 145rpx; display: block; box-sizing: border-box; left: 0rpx; top: 194rpx; position: relative">按钮</button>
+<view style="position: relative; width: 750rpx; background: #d3d3d3; height: 304rpx; display: block; box-sizing: border-box; left: 0rpx; top: 0rpx">
+  <view style="position: relative; width: 100%; background: #d3d3d3; height: 100px; left: 0rpx; top: 0rpx"></view>
+  </view>
+
+
+
+
